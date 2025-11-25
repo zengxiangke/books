@@ -1,13 +1,10 @@
 {
   "name": "books",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
+  "description": "books reading notes",
+  "private": true,
+  "keywords": ["books", "reading"],
+  "author": "arche",
   "license": "ISC",
   "packageManager": "pnpm@10.18.3"
 }
